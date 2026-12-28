@@ -1,0 +1,12 @@
+Asset,Type,Symbol,Provider,Scheme
+RELIANCE,Stock,RELIANCE.NS,Yahoo Finance,
+TCS,Stock,TCS.NS,Yahoo Finance,
+INFY,Stock,INFY.NS,Yahoo Finance,
+HDFCBANK,Stock,HDFCBANK.NS,Yahoo Finance,
+ICICIBANK,Stock,ICICIBANK.NS,Yahoo Finance,
+ITC,Stock,ITC.NS,Yahoo Finance,
+BHARTIARTL,Stock,BHARTIARTL.NS,Yahoo Finance,
+SUNPHARMA,Stock,SUNPHARMA.NS,Yahoo Finance,
+UTI_N50_FUND,Mutual Fund,120716,MFAPI (third-party),UTI Nifty 50 Index Fund - Direct Plan - Growth
+NIPPON_N50_FUND,Mutual Fund,113296,MFAPI (third-party),Nippon India Index Fund - Nifty 50 Plan - Regular Plan - Growth Option
+NIFTY50_BENCHMARK,Benchmark,^NSEI,"Yahoo Finance (price index, excludes dividends)",

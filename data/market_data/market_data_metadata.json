@@ -1,0 +1,16 @@
+{
+  "downloaded_on": "2026-11-20",
+  "history_start": "2014-11-18",
+  "history_end": "2026-11-20",
+  "benchmark": "^NSEI",
+  "risk_free_rate_assumption": 0.06,
+  "transaction_cost_one_way": 0.001,
+  "slippage_bps_one_way": 5,
+  "lookback_months": 12,
+  "requested_out_of_sample_months": 36,
+  "actual_out_of_sample_months": 13,
+  "failed_assets": [
+    "NIFTY50_MF_3: No suitable Nifty 50 Growth scheme found for search: ICICI Prudential Nifty 50 Index Fund Direct Growth"
+  ],
+  "disclaimer": "Yahoo Finance and MFAPI are third-party data sources; verify market data independently before publication."
+}
